@@ -1,9 +1,29 @@
 {
   "name": "finance-intel",
   "version": "0.7.0",
-  "description": "自主采集、持续整理、自然语言查询的本地理财情报助手",
+  "description": "自主采集、持续整理、自然语言查询的本地理财情报助手（A股/港股/美股）",
   "type": "module",
   "private": true,
+  "license": "MIT",
+  "author": { "name": "mochen040626" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mochen040626/finance-intel.git"
+  },
+  "bugs": { "url": "https://github.com/mochen040626/finance-intel/issues" },
+  "homepage": "https://github.com/mochen040626/finance-intel#readme",
+  "keywords": [
+    "finance",
+    "stock",
+    "a-share",
+    "hk-stock",
+    "us-stock",
+    "mcp",
+    "intelligence",
+    "quant",
+    "nodejs",
+    "sqlite"
+  ],
   "engines": {
     "node": ">=22.5"
   },
