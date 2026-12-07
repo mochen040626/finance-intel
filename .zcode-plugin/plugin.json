@@ -1,0 +1,15 @@
+{
+  "name": "finance-intel",
+  "version": "0.7.0",
+  "description": "Local A-share/HK/US financial intel & research: market, quotes, intel, evidence chains, filings parsing, portfolio risk, alerts, briefings, backtests, and Chinese natural-language queries via a zero-dependency MCP server.",
+  "author": { "name": "QDH" },
+  "mcpServers": {
+    "finance-intel": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/src/mcp.js"],
+      "env": { "MCP_WRITE": "0" }
+    }
+  },
+  "skills": "./skills",
+  "commands": "./commands"
+}

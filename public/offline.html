@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a1322" />
+  <title>理财情报助手 · 离线</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: #060b15; color: #dbe7f5; font: 14px/1.6 "Microsoft YaHei", system-ui, sans-serif;
+      padding: 24px calc(24px + env(safe-area-inset-left)) calc(24px + env(safe-area-inset-bottom));
+    }
+    .card { width: min(420px, 100%); border: 1px solid rgba(146,180,220,.22); border-radius: 16px; padding: 24px; background: rgba(255,255,255,.02); }
+    .logo { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: linear-gradient(135deg,#1b4f72,#0e2a44); color: #9fd8ff; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-size: 18px; margin: 0 0 8px; }
+    p { margin: 0 0 10px; color: #8fa6c2; font-size: 12.5px; }
+    ul { margin: 0 0 16px; padding-left: 18px; color: #8fa6c2; font-size: 12px; }
+    button {
+      width: 100%; padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(95,212,255,.35);
+      background: rgba(95,212,255,.12); color: #cfeaff; font-size: 13px; cursor: pointer;
+    }
+    .muted { color: #657a93; font-size: 11px; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">财</div>
+    <h1>当前处于离线状态</h1>
+    <p>页面壳已从本地缓存加载，但行情、情报与问答需要连接本地服务。</p>
+    <ul>
+      <li>确认本机 <code>npm start</code> 仍在运行</li>
+      <li>行情与情报不做离线缓存，恢复网络后会重新获取</li>
+      <li>持仓、自选与提醒保存在本地数据库，不会丢失</li>
+    </ul>
+    <button onclick="location.reload()">重新连接</button>
+    <div class="muted">理财情报助手 · 公开数据研究参考，不构成投资建议</div>
+  </main>
+</body>
+</html>

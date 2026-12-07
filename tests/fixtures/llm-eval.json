@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-11-16T18:10:00+08:00",
+  "note": "结构化结果取自本机真实 API/数据库快照；good/bad 文本用于离线验证事实守卫，不调用模型。",
+  "cases": [
+    {
+      "id": "market",
+      "query": "今天市场怎么样",
+      "intent": "market",
+      "structured": {
+        "regime": {
+          "label": "防守",
+          "score": 19,
+          "reasons": [
+            "上证指数跌破20日线"
+          ]
+        },
+        "indices": [
+          {
+            "name": "上证指数",
+            "price": 3602.57,
+            "changePct": -0.87
+          },
+          {
+            "name": "深证成指",
+            "price": 10690.78,
+            "changePct": -2.53
+          }
+        ],
+        "breadth": {
+          "up": 1126,
+          "down": 4072,
+          "limitUp": 32,
+          "limitDown": 60
+        },
+        "newsSentiment": 0.089,
+        "newsCount": 500,
+        "hours": 24
+      },
+      "good": "上证指数 3602.57 点，跌 0.87%；深证成指跌 2.53%。市场风向 19 分（防守），上涨 1126 家、下跌 4072 家。近24小时 500 条情报，情绪中性偏暖。",
+      "badNumber": "上证指数 9999 点，市场情绪乐观，上涨 8000 家。"
+    },
+    {
+      "id": "advice",
+      "query": "分析一下宁德时代",
+      "intent": "advice",
+      "structured": {
+        "code": "300750",
+        "name": "宁德时代",
+        "price": 392.4,
+        "changePct": -1.12,
+        "composite": 31,
+        "confidence": 64,
+        "scores": {
+          "technical": 28,
+          "intel": 40,
+          "market": 19
+        },
+        "verdict": {
+          "label": "偏空",
+          "action": "回避"
+        },
+        "technical": {
+          "levels": {
+            "support": 380.2,
+            "resistance": 410.5,
+            "stopRef": 368.8
+          }
+        },
+        "evidence": {
+          "count": 6,
+          "citations": [
+            {
+              "source": "交易所公告",
+              "title": "宁德时代:H股公告(翌日披露报表)",
+              "url": "https://data.eastmoney.com/notices/detail/300750/AN202611121831664865.html"
+            }
+          ]
+        }
+      },
+      "good": "综合 31 分，技术 28、情报 40、市场 19，结论偏空，参考动作回避。证据链 6 条，来源为交易所公告。支撑 380.2、压力 410.5，仅供研究参考。",
+      "badNumber": "综合 88 分，建议满仓买入。"
+    },
+    {
+      "id": "intel",
+      "query": "英伟达最近有什么消息",
+      "intent": "intel",
+      "structured": {
+        "days": 14,
+        "rows": [
+          {
+            "title": "晨星预计英伟达业绩将超预期并上调指引，财报重点在数据中心建设和长期增长预期",
+            "source": "新浪财经 7×24",
+            "url": "https://finance.sina.com.cn/7x24/",
+            "publishedAt": "2026-11-16 15:36:35",
+            "importance": 0.6657,
+            "sentiment": 0.7143
+          },
+          {
+            "title": "英伟达（NVDA）重大事项 8-K",
+            "source": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+            "publishedAt": "2026-11-12 21:52:41",
+            "importance": 0.5,
+            "sentiment": 0
+          }
+        ],
+        "evidence": {
+          "count": 9,
+          "sentimentLabel": "偏多"
+        }
+      },
+      "good": "近14日 9 条英伟达情报，情绪偏多。关键事件包括晨星上调指引，来源为新浪财经 7×24，详见 https://finance.sina.com.cn/7x24/。",
+      "badSource": "据路透社报道，英伟达将裁员 10%，详见 https://fake.example/news。"
+    }
+  ]
+}

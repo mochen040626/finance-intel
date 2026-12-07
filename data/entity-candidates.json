@@ -1,0 +1,758 @@
+{
+  "generatedAt": "2026-11-16T09:42:29.831Z",
+  "source": "东财行情 + SEC EDGAR 全文检索/submissions",
+  "hk": [
+    {
+      "market": "HK",
+      "code": "00941",
+      "secid": "116.00941",
+      "name": "中国移动",
+      "price": 80.5,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00883",
+      "secid": "116.00883",
+      "name": "中国海洋石油",
+      "price": 23.12,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00857",
+      "secid": "116.00857",
+      "name": "中国石油股份",
+      "price": 10.39,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00386",
+      "secid": "116.00386",
+      "name": "中国石油化工股份",
+      "price": 4.81,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02628",
+      "secid": "116.02628",
+      "name": "中国人寿",
+      "price": 23.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02318",
+      "secid": "116.02318",
+      "name": "中国平安",
+      "price": 51.65,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00939",
+      "secid": "116.00939",
+      "name": "建设银行",
+      "price": 10.68,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01398",
+      "secid": "116.01398",
+      "name": "工商银行",
+      "price": 8.09,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "03988",
+      "secid": "116.03988",
+      "name": "中国银行",
+      "price": 6.375,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01288",
+      "secid": "116.01288",
+      "name": "农业银行",
+      "price": 6.975,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00981",
+      "secid": "116.00981",
+      "name": "中芯国际",
+      "price": 46.08,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01211",
+      "secid": "116.01211",
+      "name": "比亚迪股份",
+      "price": 65.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02333",
+      "secid": "116.02333",
+      "name": "长城汽车",
+      "price": 5.785,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00175",
+      "secid": "116.00175",
+      "name": "吉利汽车",
+      "price": 13.58,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02020",
+      "secid": "116.02020",
+      "name": "安踏体育",
+      "price": 80.65,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09633",
+      "secid": "116.09633",
+      "name": "农夫山泉",
+      "price": 46.6,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "06862",
+      "secid": "116.06862",
+      "name": "海底捞",
+      "price": 10.44,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09992",
+      "secid": "116.09992",
+      "name": "泡泡玛特",
+      "price": 143.6,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02269",
+      "secid": "116.02269",
+      "name": "药明生物",
+      "price": 46.74,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "06160",
+      "secid": "116.06160",
+      "name": "百济神州",
+      "price": 249.4,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01801",
+      "secid": "116.01801",
+      "name": "信达生物",
+      "price": 83.9,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01093",
+      "secid": "116.01093",
+      "name": "石药集团",
+      "price": 8.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01177",
+      "secid": "116.01177",
+      "name": "中国生物制药",
+      "price": 5.51,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00762",
+      "secid": "116.00762",
+      "name": "中国联通",
+      "price": 5.375,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00728",
+      "secid": "116.00728",
+      "name": "中国电信",
+      "price": 4.445,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00902",
+      "secid": "116.00902",
+      "name": "华能国际电力股份",
+      "price": 6.265,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01088",
+      "secid": "116.01088",
+      "name": "中国神华",
+      "price": 43.98,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02899",
+      "secid": "116.02899",
+      "name": "紫金矿业(五百)",
+      "price": 25.98,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02388",
+      "secid": "116.02388",
+      "name": "中银香港",
+      "price": 49.8,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00011",
+      "secid": "116.00011",
+      "name": "恒生银行",
+      "price": null,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02382",
+      "secid": "116.02382",
+      "name": "舜宇光学科技",
+      "price": 63.65,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02018",
+      "secid": "116.02018",
+      "name": "瑞声科技",
+      "price": 34.44,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00285",
+      "secid": "116.00285",
+      "name": "比亚迪电子",
+      "price": 18.62,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "01347",
+      "secid": "116.01347",
+      "name": "华虹宏力",
+      "price": 69.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00020",
+      "secid": "116.00020",
+      "name": "商汤-W",
+      "price": 1.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09961",
+      "secid": "116.09961",
+      "name": "携程集团-S",
+      "price": 345.4,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09901",
+      "secid": "116.09901",
+      "name": "新东方-S",
+      "price": 41.88,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09987",
+      "secid": "116.09987",
+      "name": "百胜中国",
+      "price": 396,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09626",
+      "secid": "116.09626",
+      "name": "哔哩哔哩-W",
+      "price": 104.1,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02390",
+      "secid": "116.02390",
+      "name": "知乎-W",
+      "price": 6.835,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "09898",
+      "secid": "116.09898",
+      "name": "微博-SW",
+      "price": 48.08,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02423",
+      "secid": "116.02423",
+      "name": "贝壳-W",
+      "price": 45.6,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "02618",
+      "secid": "116.02618",
+      "name": "京东物流",
+      "price": 10.26,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00992",
+      "secid": "116.00992",
+      "name": "联想集团",
+      "price": 16.58,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "06618",
+      "secid": "116.06618",
+      "name": "京东健康",
+      "price": 41.28,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "00268",
+      "secid": "116.00268",
+      "name": "金蝶国际",
+      "price": 8.69,
+      "currency": "HKD"
+    },
+    {
+      "market": "HK",
+      "code": "03888",
+      "secid": "116.03888",
+      "name": "金山软件",
+      "price": 24.04,
+      "currency": "HKD"
+    }
+  ],
+  "us": [
+    {
+      "market": "US",
+      "ticker": "SMCI",
+      "secid": "105.SMCI",
+      "name": "超微电脑",
+      "exchangeName": "Super Micro Computer, Inc.",
+      "cik": "1375365",
+      "price": 26.865,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "PLTR",
+      "secid": "105.PLTR",
+      "name": "Palantir Technologies Inc-A",
+      "exchangeName": "Palantir Technologies Inc.",
+      "cik": "1321655",
+      "price": 167.99,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "UBER",
+      "secid": "106.UBER",
+      "name": "优步",
+      "exchangeName": "Uber Technologies, Inc",
+      "cik": "1543151",
+      "price": 69.69,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "ABNB",
+      "secid": "105.ABNB",
+      "name": "爱彼迎",
+      "exchangeName": "Airbnb, Inc.",
+      "cik": "1559720",
+      "price": 186.78,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "SBUX",
+      "secid": "105.SBUX",
+      "name": "星巴克",
+      "exchangeName": "STARBUCKS CORP",
+      "cik": "829224",
+      "price": 106.44,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "NKE",
+      "secid": "106.NKE",
+      "name": "耐克",
+      "exchangeName": "NIKE, Inc.",
+      "cik": "320187",
+      "price": 37.99,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "WMT",
+      "secid": "105.WMT",
+      "name": "沃尔玛",
+      "exchangeName": "Walmart Inc.",
+      "cik": "104169",
+      "price": 128.09,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "UNH",
+      "secid": "106.UNH",
+      "name": "联合健康",
+      "exchangeName": "UNITEDHEALTH GROUP INC",
+      "cik": "731766",
+      "price": 407.46,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "ADBE",
+      "secid": "105.ADBE",
+      "name": "奥多比",
+      "exchangeName": "ADOBE INC.",
+      "cik": "796343",
+      "price": 243.08,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "TXN",
+      "secid": "105.TXN",
+      "name": "德州仪器",
+      "exchangeName": "TEXAS INSTRUMENTS INC",
+      "cik": "97476",
+      "price": 303.6,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "AMAT",
+      "secid": "105.AMAT",
+      "name": "应用材料",
+      "exchangeName": "APPLIED MATERIALS INC /DE",
+      "cik": "6951",
+      "price": 370.5,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "LRCX",
+      "secid": "105.LRCX",
+      "name": "拉姆研究",
+      "exchangeName": "LAM RESEARCH CORP",
+      "cik": "707549",
+      "price": 225.92,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "KLAC",
+      "secid": "105.KLAC",
+      "name": "科磊",
+      "exchangeName": "KLA CORP",
+      "cik": "319201",
+      "price": 152.32,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "DELL",
+      "secid": "106.DELL",
+      "name": "戴尔科技",
+      "exchangeName": "Dell Technologies Inc.",
+      "cik": "1571996",
+      "price": 344.53,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "HPQ",
+      "secid": "106.HPQ",
+      "name": "惠普",
+      "exchangeName": "HP INC",
+      "cik": "47217",
+      "price": 29.36,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "WDC",
+      "secid": "105.WDC",
+      "name": "西部数据",
+      "exchangeName": "WESTERN DIGITAL CORP",
+      "cik": "106040",
+      "price": 295.65,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "MRK",
+      "secid": "106.MRK",
+      "name": "默沙东",
+      "exchangeName": "Merck & Co., Inc.",
+      "cik": "310158",
+      "price": 147.76,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "ABBV",
+      "secid": "106.ABBV",
+      "name": "艾伯维",
+      "exchangeName": "AbbVie Inc.",
+      "cik": "1551152",
+      "price": 295.03,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "PEP",
+      "secid": "105.PEP",
+      "name": "百事",
+      "exchangeName": "PEPSICO INC",
+      "cik": "77476",
+      "price": 145.44,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "HD",
+      "secid": "106.HD",
+      "name": "家得宝",
+      "exchangeName": "HOME DEPOT, INC.",
+      "cik": "354950",
+      "price": 348.69,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "BLK",
+      "secid": "106.BLK",
+      "name": "贝莱德",
+      "exchangeName": "BlackRock Finance, Inc.",
+      "cik": "1364742",
+      "price": 1222.91,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "RTX",
+      "secid": "106.RTX",
+      "name": "雷神技术",
+      "exchangeName": "RTX Corp",
+      "cik": "101829",
+      "price": 198.58,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "CAT",
+      "secid": "106.CAT",
+      "name": "卡特彼勒",
+      "exchangeName": "CATERPILLAR INC",
+      "cik": "18230",
+      "price": 600.2,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "GE",
+      "secid": "106.GE",
+      "name": "GE航空航天",
+      "exchangeName": "GENERAL ELECTRIC CO",
+      "cik": "40545",
+      "price": 331.81,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "UPS",
+      "secid": "106.UPS",
+      "name": "联合包裹服务",
+      "exchangeName": "UNITED PARCEL SERVICE INC",
+      "cik": "1090727",
+      "price": 112.4,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "FDX",
+      "secid": "106.FDX",
+      "name": "联邦快递",
+      "exchangeName": "FEDEX CORP",
+      "cik": "1048911",
+      "price": 324.14,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "DAL",
+      "secid": "106.DAL",
+      "name": "达美航空",
+      "exchangeName": "DELTA AIR LINES, INC.",
+      "cik": "27904",
+      "price": 86.25,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "TAL",
+      "secid": "106.TAL",
+      "name": "好未来",
+      "exchangeName": "TAL Education Group",
+      "cik": "1499620",
+      "price": 10.28,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "BEKE",
+      "secid": "106.BEKE",
+      "name": "贝壳",
+      "exchangeName": "KE Holdings Inc.",
+      "cik": "1809587",
+      "price": 17.86,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "FUTU",
+      "secid": "105.FUTU",
+      "name": "富途控股",
+      "exchangeName": "Futu Holdings Ltd",
+      "cik": "1754581",
+      "price": 95.75,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "VIPS",
+      "secid": "106.VIPS",
+      "name": "唯品会",
+      "exchangeName": "Vipshop Holdings Ltd",
+      "cik": "1529192",
+      "price": 13.26,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "IQ",
+      "secid": "105.IQ",
+      "name": "爱奇艺",
+      "exchangeName": "iQIYI, Inc.",
+      "cik": "1722608",
+      "price": 0.828,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "ZH",
+      "secid": "106.ZH",
+      "name": "知乎",
+      "exchangeName": "Zhihu Inc.",
+      "cik": "1835724",
+      "price": 2.66,
+      "currency": "USD",
+      "unverified": false
+    },
+    {
+      "market": "US",
+      "ticker": "ATHM",
+      "secid": "106.ATHM",
+      "name": "汽车之家",
+      "exchangeName": "Autohome Inc.",
+      "cik": "1527636",
+      "price": 21.8,
+      "currency": "USD",
+      "unverified": false
+    }
+  ]
+}

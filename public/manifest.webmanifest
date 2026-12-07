@@ -1,0 +1,19 @@
+{
+  "name": "理财情报助手",
+  "short_name": "财智",
+  "description": "自主采集、持续整理、自然语言查询的本地 A 股/港美股理财情报助手",
+  "start_url": "/#overview",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#060b15",
+  "theme_color": "#0a1322",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

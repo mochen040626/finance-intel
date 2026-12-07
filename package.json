@@ -1,0 +1,30 @@
+{
+  "name": "finance-intel",
+  "version": "0.7.0",
+  "description": "自主采集、持续整理、自然语言查询的本地理财情报助手",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "cli": "node src/cli.js",
+    "mcp": "node src/mcp.js",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.js",
+    "mcp:smoke": "node scripts/mcp-smoke.js && node scripts/mcp-write-smoke.js",
+    "ui:smoke": "node scripts/ui-smoke.js",
+    "eval:retrieval": "node scripts/eval-retrieval.js",
+    "entity:sync": "node scripts/entity-sync.js",
+    "eval:fixture": "node scripts/make-eval-fixture.js",
+    "push:keys": "node scripts/vapid-keys.js",
+    "eval:llm": "node scripts/eval-llm.js",
+    "filings:sync": "node scripts/filings-sync.js",
+    "pdf:smoke": "node scripts/pdf-smoke.js",
+    "alerts:tick": "node scripts/alerts-tick.js",
+    "alerts:task": "node scripts/alert-task.js",
+    "audit:export": "node scripts/audit-export.js"
+  }
+}

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0a1322" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="财智" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>理财情报助手</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icon.svg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">财</div>
+        <div class="brand-text">
+          <h1>理财情报助手</h1>
+          <p>采集 · 整理 · 分析 · 问答</p>
+        </div>
+      </div>
+      <nav id="nav">
+        <button class="nav-item active" data-tab="overview"><span class="ico">◉</span>市场概览</button>
+        <button class="nav-item" data-tab="intel"><span class="ico">▤</span>情报流<span id="intelDot" class="dot hidden"></span></button>
+        <button class="nav-item" data-tab="watch"><span class="ico">★</span>自选与提醒</button>
+        <button class="nav-item" data-tab="portfolio"><span class="ico">▦</span>持仓管理</button>
+        <button class="nav-item" data-tab="assistant"><span class="ico">✦</span>智能问答</button>
+      </nav>
+      <div class="side-foot">
+        <div class="side-row"><span id="llmBadge" class="pill">规则分析</span><span id="mktClock" class="muted">—</span></div>
+        <button id="refreshAll" class="btn ghost full">刷新数据</button>
+        <div class="muted tiny">公开数据，仅供研究参考，不构成投资建议。</div>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div class="market-state" id="marketState">
+          <span class="live-dot"></span><span>正在连接本地服务…</span>
+        </div>
+        <div class="top-actions">
+          <span id="offlineBadge" class="pill hidden">离线</span>
+          <button id="btnRefresh" class="btn ghost">更新快照</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section id="tab-overview" class="tab active">
+          <div class="regime-card">
+            <div class="regime-main">
+              <span class="eyebrow">市场风向</span>
+              <div class="regime-line"><h2 id="regimeLabel">—</h2><span id="regimeScore" class="score-pill">—</span></div>
+              <p id="regimeSummary" class="regime-summary">数据加载中…</p>
+              <div id="regimeReasons" class="chips"></div>
+            </div>
+            <div class="gauge" id="gauge"><div class="gauge-inner"><strong id="gaugeValue">—</strong><span>风向分</span></div></div>
+          </div>
+
+          <div id="indexGrid" class="index-grid"></div>
+
+          <div class="grid-2">
+            <div class="panel">
+              <div class="panel-head"><h3>板块主力资金</h3><span id="sectorNote" class="muted tiny">按净流入排序</span></div>
+              <div id="sectorFlows" class="sector-wrap"><div class="skeleton"></div></div>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><h3>高价值情报</h3><button class="link" data-goto="intel">查看全部 →</button></div>
+              <div id="topIntel" class="intel-mini"><div class="skeleton"></div></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head"><h3>自选速览</h3><button class="link" data-goto="watch">管理自选 →</button></div>
+            <div id="watchQuick" class="watch-quick"><div class="skeleton"></div></div>
+          </div>
+        </section>
+
+        <section id="tab-intel" class="tab">
+          <div class="section-head">
+            <div>
+              <h2>情报流</h2>
+              <p class="muted">新闻、7×24 快讯、公告与券商研报，自动去重、实体识别、情绪与重要度打分。</p>
+            </div>
+            <div id="intelStats" class="stat-row"></div>
+          </div>
+          <div class="toolbar">
+            <select id="intelKind">
+              <option value="">全部类型</option>
+              <option value="news">新闻</option>
+              <option value="live">快讯</option>
+              <option value="announcement">公告</option>
+              <option value="report">研报</option>
+            </select>
+            <select id="intelDays">
+              <option value="1">近1天</option>
+              <option value="3">近3天</option>
+              <option value="7" selected>近7天</option>
+              <option value="30">近30天</option>
+            </select>
+            <select id="intelMin">
+              <option value="0">全部重要度</option>
+              <option value="0.5">重要 ≥ 0.5</option>
+              <option value="0.65">重要 ≥ 0.65</option>
+              <option value="0.8">重要 ≥ 0.8</option>
+            </select>
+            <input id="intelQuery" type="search" placeholder="搜索标题/正文，或输入股票代码" />
+            <button id="intelSearch" class="btn">筛选</button>
+          </div>
+          <div id="intelList" class="intel-list"><div class="skeleton tall"></div></div>
+        </section>
+
+        <section id="tab-watch" class="tab">
+          <div class="section-head">
+            <div><h2>自选与提醒</h2><p class="muted">自选会自动进入情报采集优先级；点击任一标的查看完整分析。</p></div>
+          </div>
+          <div class="panel">
+            <div class="inline-form">
+              <input id="watchCode" placeholder="代码，如 600519 / 00700 / 105.AAPL" maxlength="18" />
+              <input id="watchName" placeholder="名称（可留空自动识别）" />
+              <button id="watchAdd" class="btn">加入自选</button>
+            </div>
+            <div id="watchList" class="watch-list"><div class="skeleton tall"></div></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head">
+              <h3>价格提醒</h3>
+              <div class="head-actions"><span class="muted tiny">一次性触发，可在触发后重新启用</span><span id="pushHint" class="muted tiny"></span><button id="pushBtn" class="mini-btn hidden">开启后台推送</button><button id="notifyBtn" class="mini-btn">开启通知</button></div>
+            </div>
+            <div class="inline-form wrap">
+              <input id="alertCode" placeholder="代码，如 600519 / 00700" maxlength="18" />
+              <select id="alertType">
+                <option value="price_below">价格跌破</option>
+                <option value="price_above">价格突破</option>
+                <option value="pct_below">跌幅超过(%)</option>
+                <option value="pct_above">涨幅超过(%)</option>
+              </select>
+              <input id="alertThreshold" placeholder="阈值，如 1400 或 5" />
+              <button id="alertAdd" class="btn">设置提醒</button>
+            </div>
+            <div id="alertList" class="alert-list"></div>
+            <div id="alertStatus" class="muted tiny" style="margin-top:6px"></div>
+          </div>
+        </section>
+
+        <section id="tab-portfolio" class="tab">
+          <div class="section-head">
+            <div><h2>持仓管理</h2><p class="muted">平均成本法计算持仓；支持多组合、现金流水、TWR/MWR 与再平衡清单。</p></div>
+            <button id="portfolioReload" class="btn ghost">刷新</button>
+          </div>
+          <div class="toolbar">
+            <select id="portfolioSelect"></select>
+            <input id="portfolioName" placeholder="新组合名称" maxlength="40" />
+            <button id="portfolioAdd" class="btn ghost">新建组合</button>
+            <span id="portfolioMeta" class="muted tiny"></span>
+          </div>
+          <div id="portfolioTotals" class="totals"></div>
+          <div id="portfolioPerformance" class="panel"><div class="skeleton"></div></div>
+          <div class="panel">
+            <div class="panel-head"><h3>现金流水</h3><span class="muted tiny">正数入金，负数出金；用于 TWR/MWR</span></div>
+            <form id="cashForm" class="inline-form wrap">
+              <input id="cashDate" type="date" />
+              <select id="cashCurrency"><option value="CNY">CNY</option><option value="USD">USD</option><option value="HKD">HKD</option></select>
+              <input id="cashAmount" type="number" step="0.01" placeholder="金额，正入金/负出金" required />
+              <input id="cashNote" placeholder="备注（可选）" />
+              <button class="btn ghost" type="submit">记录流水</button>
+            </form>
+            <div id="cashFlowList" class="alert-list"></div>
+          </div>
+          <div class="grid-2">
+            <div class="panel">
+              <div class="panel-head"><h3>新增交易</h3><span class="muted tiny">记录后才参与盈亏计算</span></div>
+              <form id="tradeForm" class="form-grid">
+                <label>代码<input name="code" maxlength="18" placeholder="600519 / 00700 / 105.AAPL" required /></label>
+                <label>方向<select name="side"><option value="buy">买入</option><option value="sell">卖出</option></select></label>
+                <label>价格<input name="price" type="number" step="0.001" min="0" required /></label>
+                <label>数量（股）<input name="qty" type="number" step="1" min="1" required /></label>
+                <label>手续费<input name="fee" type="number" step="0.01" min="0" value="0" /></label>
+                <label>日期<input name="tradeDate" type="date" /></label>
+                <label class="span2">备注<input name="note" placeholder="可选" /></label>
+                <button class="btn span2" type="submit">保存交易</button>
+              </form>
+            </div>
+            <div class="panel">
+              <div class="panel-head"><h3>组合风险</h3><span class="muted tiny">集中度、分散度与合成基准</span></div>
+              <div id="portfolioRisk" class="risk-box"></div>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>再平衡清单</h3><span class="muted tiny">只生成建议，不执行交易</span></div>
+            <div class="inline-form wrap">
+              <select id="rebalanceMode">
+                <option value="explicit">指定权重</option>
+                <option value="equal">持仓等权</option>
+                <option value="riskParity">风险平价</option>
+                <option value="sectorNeutral">行业中性</option>
+              </select>
+              <input id="rebalanceTargets" placeholder="目标权重，如 600519:40,510300:30,现金:30" />
+              <input id="rebalanceReserve" type="number" min="0" max="95" value="10" placeholder="现金保留%" />
+              <input id="rebalanceMaxWeight" type="number" min="0" max="100" placeholder="单票上限%" />
+              <input id="rebalanceMaxIndustry" type="number" min="0" max="100" placeholder="行业上限%" />
+              <input id="rebalanceFeeBps" type="number" min="0" step="0.1" placeholder="费率 bps（可选）" />
+              <input id="rebalanceSellTaxBps" type="number" min="0" step="0.1" placeholder="卖出税费 bps（可选）" />
+              <input id="rebalanceMinFee" type="number" min="0" step="0.01" placeholder="最低费 ¥（可选）" />
+              <button id="rebalanceBtn" class="btn ghost">生成清单</button>
+            </div>
+            <div id="rebalanceBox" class="muted tiny"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>持仓明细</h3><span class="muted tiny">点击标的查看分析</span></div>
+            <div id="positionTable" class="table-wrap"></div>
+          </div>
+          <div class="panel">
+            <div class="panel-head"><h3>交易记录</h3><span class="muted tiny">按日期倒序</span></div>
+            <div id="tradeTable" class="table-wrap"></div>
+          </div>
+        </section>
+
+        <section id="tab-assistant" class="tab">
+          <div class="assistant-shell">
+            <div class="assistant-head">
+              <div><h2>智能问答</h2><p class="muted">用自然语言查行情、看情报、诊断持仓、记录交易、设置提醒。</p></div>
+              <label id="llmToggleWrap" class="toggle hidden"><input type="checkbox" id="llmToggle" checked /> 模型解读</label>
+            </div>
+            <div id="chatLog" class="chat-log"></div>
+            <div id="chatSuggestions" class="chat-suggestions"></div>
+            <form id="chatForm" class="chat-form">
+              <textarea id="chatInput" rows="1" placeholder="例如：今天市场怎么样？ / 分析一下宁德时代 / 记录买入 600519 100股 1400元"></textarea>
+              <button class="btn" type="submit">发送</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <button id="modalClose" class="modal-close" aria-label="关闭">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
